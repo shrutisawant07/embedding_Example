@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Secrets (for when you add a Gemini key on Day 5)
+.env
+.env.*
+!.env.example
+
+# Generated data (rebuild with: node index.js)
+vectors.json
+
+# Local model files, if you downloaded them by hand
+models/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
